@@ -6,7 +6,7 @@ import { ThemeProvider } from "./context/ThemeContext" // Import providernya
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <ThemeProvider> {/* Bungkus App di sini */}
+    <ThemeProvider> 
       <App />
     </ThemeProvider>
   </React.StrictMode>,

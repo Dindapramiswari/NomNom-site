@@ -51,14 +51,14 @@ const GetStarted = () => {
           <div className="absolute w-[280px] h-[280px] sm:w-[350px] sm:h-[350px] lg:w-[450px] lg:h-[450px] bg-[#FFD93D] rounded-full -z-10"></div>
           
           <div className="relative">
-            {/* Gambar Orang Makan Pizza (Tanpa Background) */}
+            {/* Gambar Pizza (Tanpa Background) */}
             <img 
               src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?q=80&w=800" 
               alt="Enjoying Pizza" 
               className="w-full max-w-[320px] md:max-w-[450px] object-contain drop-shadow-2xl"
             />
             
-            {/* Floating Kentang (Pake Container Glass agar lebih Clean) */}
+            {/* Floating Kentang (Pake Container Glass) */}
             <div className="absolute -top-4 -right-2 md:top-4 md:-right-8 animate-bounce">
               <div className="bg-white/80 backdrop-blur-md p-3 rounded-2xl shadow-xl border border-white flex items-center justify-center">
                 <span className="text-4xl md:text-5xl drop-shadow-sm">🍟</span>

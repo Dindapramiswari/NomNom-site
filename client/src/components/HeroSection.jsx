@@ -1,5 +1,5 @@
 import React from "react";
-// Gabungkan semua dalam satu baris import saja
+
 import { Play, Truck } from "lucide-react"; 
 
 const HeroSection = () => {
